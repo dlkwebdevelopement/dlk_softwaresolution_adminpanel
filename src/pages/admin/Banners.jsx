@@ -533,7 +533,7 @@ export default function Banners() {
                         <UploadCloud className="w-8 h-8 text-blue-600" />
                       </div>
                       <p className="text-sm font-medium text-gray-700">Click to upload</p>
-                      <p className="text-xs text-gray-400 mt-1">PNG, JPG up to 10MB (Recommended size: 1920x1080)</p>
+                      <p className="text-xs text-gray-400 mt-1">PNG, JPG up to 10MB (Recommended size: 1920x800)</p>
                     </label>
                   )}
                   <input
@@ -575,7 +575,7 @@ export default function Banners() {
                 <div>
                   <h3 className="text-xl font-bold text-gray-900">Crop Banner Image</h3>
                   <p className="text-sm text-gray-500 mt-1">
-                    Drag to adjust crop area | Use slider to zoom | Recommended ratio: 1920x1080
+                    Drag to adjust crop area | Use slider to zoom | Recommended ratio: 1920x800 (Widescreen)
                   </p>
                 </div>
                 <button
@@ -598,7 +598,7 @@ export default function Banners() {
                   image={imageToCrop}
                   crop={crop}
                   zoom={zoom}
-                  aspect={1920 / 1080}
+                  aspect={1920 / 800}
                   onCropChange={setCrop}
                   onCropComplete={onCropComplete}
                   onZoomChange={setZoom}
@@ -695,7 +695,7 @@ export default function Banners() {
                 </button>
               </div>
               <div className="flex-1 overflow-y-auto">
-                <div className="relative w-full aspect-[16/9] bg-gray-100">
+                <div className="relative w-full aspect-[12/5] bg-gray-100">
                   <img
                     src={fullViewData.photoUrl}
                     alt={fullViewData.title}
